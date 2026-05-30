@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "description": "Drift thresholds trained on CERT r1 \u2014 Z-score per feature at 5% FPR",
+  "alert_composite_threshold": 10.0,
+  "weights": {
+    "login_count": 0.05,
+    "failed_logins": 0.1,
+    "unique_ips": 0.08,
+    "off_hours": 0.1,
+    "fail_rate": 0.1,
+    "file_count": 0.05,
+    "sensitive_count": 0.12,
+    "delete_count": 0.08,
+    "sensitive_rate": 0.12,
+    "cmd_count": 0.03,
+    "suspicious_count": 0.08,
+    "unique_commands": 0.02,
+    "suspicious_rate": 0.07
+  },
+  "feature_thresholds": {
+    "login_count": 2.88,
+    "failed_logins": 1.5,
+    "unique_ips": 1.5,
+    "off_hours": 2.646,
+    "fail_rate": 1.5,
+    "file_count": 12.906,
+    "sensitive_count": 1.5,
+    "delete_count": 1.5,
+    "sensitive_rate": 1.5,
+    "cmd_count": 4.066,
+    "suspicious_count": 2.604,
+    "unique_commands": 3.932,
+    "suspicious_rate": 2.256
+  },
+  "baseline_window_days": 30,
+  "monitor_window_days": 7,
+  "min_events_for_baseline": 10
+}

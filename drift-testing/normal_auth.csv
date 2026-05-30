@@ -1,0 +1,6 @@
+username,timestamp,event_type,source_ip,success
+alice,2024-01-10 09:15:00,login,10.0.0.1,true
+alice,2024-01-11 08:50:00,login,10.0.0.1,true
+alice,2024-01-12 09:05:00,login,10.0.0.1,true
+alice,2024-01-13 09:20:00,login,10.0.0.1,true
+alice,2024-01-14 08:45:00,login,10.0.0.1,true

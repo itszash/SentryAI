@@ -1,0 +1,6 @@
+username,timestamp,filename,action
+bob,2024-01-10 02:25:00,salary_2024.xlsx,read
+bob,2024-01-10 02:26:00,credential_store.txt,read
+bob,2024-01-10 02:27:00,financial_report_q4.pdf,read
+bob,2024-01-11 23:50:00,password_list.txt,read
+bob,2024-01-12 01:35:00,confidential_project.docx,read

